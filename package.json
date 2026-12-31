@@ -1,7 +1,7 @@
 {
-  "name": "collaborative-fork-pull-lab",
+  "name": "swe311-collaborative-lab",
   "version": "1.0.0",
-  "description": "Collaborative Fork-and-Pull GitHub Actions Lab",
+  "description": "SWE311 Collaborative Fork-and-Pull GitHub Actions Lab",
   "main": "index.js",
   "scripts": {
     "lint": "eslint .",
@@ -9,16 +9,20 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ugt1944/Collaborative-fork-pull-lab.git"
+    "url": "https://github.com/ugt1944/SWE311-collaborative-lab.git"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "SWE311",
+    "github-actions",
+    "collaboration"
+  ],
+  "author": "Amanda",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/ugt1944/Collaborative-fork-pull-lab/issues"
+    "url": "https://github.com/ugt1944/SWE311-collaborative-lab/issues"
   },
-  "homepage": "https://github.com/ugt1944/Collaborative-fork-pull-lab#readme",
+  "homepage": "https://github.com/ugt1944/SWE311-collaborative-lab#readme",
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "eslint": "^10.17.0",
